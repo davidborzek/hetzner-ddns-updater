@@ -6,7 +6,7 @@ toolchain go1.27.5
 
 require (
 	github.com/caarlos0/env/v11 v11.4.2
-	github.com/creasty/defaults v1.11.0
+	github.com/creasty/defaults v1.11.1
 	github.com/go-playground/validator/v10 v10.30.6
 	github.com/go-resty/resty/v2 v2.17.2
 	github.com/jarcoal/httpmock v1.4.2
